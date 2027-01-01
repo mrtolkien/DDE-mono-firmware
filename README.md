@@ -1,13 +1,15 @@
 # Firmware for the DokoDemoErgo Mono
 
-Two firmwares for the same keyboard, the version without trackpads: 34 Kailh Choc v1 keys, four buttons, 59 lights, an RP2040, USB only. Take one.
+Two firmwares for the same keyboard, the version without trackpads: 34 Kailh Choc v1 keys, four buttons, 59 lights, an RP2040, USB only.
 
-| | Change keys with | File |
-|---|---|---|
-| **QMK** | [Vial](https://get.vial.today), or [vial.rocks](https://vial.rocks) in Chrome | `dokodemo_mono-qmk-vial.uf2` |
-| **ZMK** | [ZMK Studio](https://zmk.studio), in Chrome or as an app | `dokodemo_mono-zmk-studio.uf2` |
+**We recommend QMK for now.** It does far more with the lights, and Vial sets them too. Take ZMK if you already use it on another keyboard.
 
-Both start with the same keys, and need no new firmware to change them. A third file, `dokodemo_mono-qmk-default.uf2`, is plain QMK without an app.
+| | Change keys with | Light patterns | File |
+|---|---|---|---|
+| **QMK** (recommended) | [Vial](https://get.vial.today), or [vial.rocks](https://vial.rocks) in Chrome | 19, six of them react to typing; set in Vial or with keys | `dokodemo_mono-qmk-vial.uf2` |
+| **ZMK** | [ZMK Studio](https://zmk.studio), in Chrome or as an app | 4; set with keys only | `dokodemo_mono-zmk-studio.uf2` |
+
+Both start with the same keys, and you can change those without a new firmware. A third file, `dokodemo_mono-qmk-default.uf2`, is plain QMK without an app.
 
 > [!WARNING]
 > **No real keyboard has run this yet.** The first boards are not made. All three firmwares were tested in an emulator of the chip, with the matrix, the lights, the flash memory and a USB computer around it: see [Tests](#tests).
