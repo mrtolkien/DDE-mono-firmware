@@ -32,7 +32,7 @@
         "max_brightness": 200,
         "default": {
             "val": 110,
-            "speed": 48
+            "speed": 32
         },
         "animations": {
             "breathing": true,

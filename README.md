@@ -51,6 +51,62 @@ The 59 lights could take 2.6 A at full white, and a USB port gives 0.5 A. So bot
 
 The lights have their own power switch. It is on only when the computer is awake and something is lit, because even black lights take 35 mA.
 
+The 19 patterns of QMK, with their names in Vial. This is a 3D render, lit with what the firmware really sends to each light, at the speed that the keyboard starts with. How bright it all looks is a guess until the first boards are made. Band Val and Typing Heatmap are shown at the highest brightness: at the one that the keyboard starts with, they are dim.
+
+### Move by themselves
+
+<table>
+<tr>
+<td width="50%" align="center"><picture><source srcset="docs/lights/cycle-left-right.avif" type="image/avif"><img src="docs/lights/cycle-left-right.webp" width="480" alt="Cycle Left Right"></picture><br>Cycle Left Right</td>
+<td width="50%" align="center"><picture><source srcset="docs/lights/rainbow-chevron.avif" type="image/avif"><img src="docs/lights/rainbow-chevron.webp" width="480" alt="Rainbow Moving Chevron"></picture><br>Rainbow Moving Chevron</td>
+</tr>
+<tr>
+<td width="50%" align="center"><picture><source srcset="docs/lights/cycle-up-down.avif" type="image/avif"><img src="docs/lights/cycle-up-down.webp" width="480" alt="Cycle Up Down"></picture><br>Cycle Up Down</td>
+<td width="50%" align="center"><picture><source srcset="docs/lights/cycle-out-in.avif" type="image/avif"><img src="docs/lights/cycle-out-in.webp" width="480" alt="Cycle Out In"></picture><br>Cycle Out In</td>
+</tr>
+<tr>
+<td width="50%" align="center"><picture><source srcset="docs/lights/cycle-pinwheel.avif" type="image/avif"><img src="docs/lights/cycle-pinwheel.webp" width="480" alt="Cycle Pinwheel"></picture><br>Cycle Pinwheel</td>
+<td width="50%" align="center"><picture><source srcset="docs/lights/cycle-all.avif" type="image/avif"><img src="docs/lights/cycle-all.webp" width="480" alt="Cycle All"></picture><br>Cycle All</td>
+</tr>
+<tr>
+<td width="50%" align="center"><picture><source srcset="docs/lights/hue-wave.avif" type="image/avif"><img src="docs/lights/hue-wave.webp" width="480" alt="Hue Wave"></picture><br>Hue Wave</td>
+<td width="50%" align="center"><picture><source srcset="docs/lights/raindrops.avif" type="image/avif"><img src="docs/lights/raindrops.webp" width="480" alt="Raindrops"></picture><br>Raindrops</td>
+</tr>
+<tr>
+<td width="50%" align="center"><picture><source srcset="docs/lights/breathing.avif" type="image/avif"><img src="docs/lights/breathing.webp" width="480" alt="Breathing"></picture><br>Breathing</td>
+<td width="50%" align="center"><picture><source srcset="docs/lights/band.avif" type="image/avif"><img src="docs/lights/band.webp" width="480" alt="Band Val"></picture><br>Band Val</td>
+</tr>
+</table>
+
+### React to typing
+
+<table>
+<tr>
+<td width="50%" align="center"><picture><source srcset="docs/lights/typing-heatmap.avif" type="image/avif"><img src="docs/lights/typing-heatmap.webp" width="480" alt="Typing Heatmap"></picture><br>Typing Heatmap</td>
+<td width="50%" align="center"><picture><source srcset="docs/lights/solid-reactive-simple.avif" type="image/avif"><img src="docs/lights/solid-reactive-simple.webp" width="480" alt="Solid Reactive Simple"></picture><br>Solid Reactive Simple</td>
+</tr>
+<tr>
+<td width="50%" align="center"><picture><source srcset="docs/lights/solid-reactive.avif" type="image/avif"><img src="docs/lights/solid-reactive.webp" width="480" alt="Solid Reactive"></picture><br>Solid Reactive</td>
+<td width="50%" align="center"><picture><source srcset="docs/lights/solid-reactive-wide.avif" type="image/avif"><img src="docs/lights/solid-reactive-wide.webp" width="480" alt="Solid Reactive Wide"></picture><br>Solid Reactive Wide</td>
+</tr>
+<tr>
+<td width="50%" align="center"><picture><source srcset="docs/lights/splash.avif" type="image/avif"><img src="docs/lights/splash.webp" width="480" alt="Splash"></picture><br>Splash</td>
+<td width="50%" align="center"><picture><source srcset="docs/lights/solid-splash.avif" type="image/avif"><img src="docs/lights/solid-splash.webp" width="480" alt="Solid Splash"></picture><br>Solid Splash</td>
+</tr>
+</table>
+
+### Stand still
+
+<table>
+<tr>
+<td width="50%" align="center"><picture><source srcset="docs/lights/solid.avif" type="image/avif"><img src="docs/lights/solid.webp" width="480" alt="Solid Color"></picture><br>Solid Color</td>
+<td width="50%" align="center"><picture><source srcset="docs/lights/gradient-left-right.avif" type="image/avif"><img src="docs/lights/gradient-left-right.webp" width="480" alt="Gradient Left Right"></picture><br>Gradient Left Right</td>
+</tr>
+<tr>
+<td width="50%" align="center"><picture><source srcset="docs/lights/gradient-up-down.avif" type="image/avif"><img src="docs/lights/gradient-up-down.webp" width="480" alt="Gradient Up Down"></picture><br>Gradient Up Down</td>
+</tr>
+</table>
+
 ## Build it
 
 With Docker running:
@@ -86,4 +142,4 @@ The USB numbers are placeholders: QMK's `FEED:4D4E`, and the one that all ZMK ke
 
 ## Licence
 
-`qmk/` is GPL-2.0-or-later, like QMK. Everything else is MIT.
+`qmk/` is GPL-2.0-or-later, like QMK. The pictures in `docs/lights/` show [KLP Lamé keycaps](https://github.com/braindefender/KLP-Lame-Keycaps) by braindefender, and are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) like these. Everything else is MIT.

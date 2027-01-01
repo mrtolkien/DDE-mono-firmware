@@ -342,6 +342,31 @@ const vial = {
     return `red at ${leds[7][0]} of 255`;
   },
 
+  async 'Vial: the two patterns that light up the key you press'(fw) {
+    const m = await ready(fw);
+    const v = new Vial(m);
+    const [key, own] = [at('T'), BOARD.keys[at('T')].light];
+    const now = () => m.lights.frames.at(-1).leds;
+    for (const speed of [48, 128, 255]) {
+      const faded = 65535 / speed + 150;
+      await v.ask(7, 0x41, 31, 0, speed, 128, 255, 110); // solid reactive simple
+      await m.go(150);
+      assert.ok(now().every((c) => !Math.max(...c)), `speed ${speed}: dark until a key is pressed`);
+      m.tap(key, 20, 40);
+      await m.go(1);
+      assert.deepEqual(now().flatMap((c, i) => (Math.max(...c) ? [i] : [])), [own], `speed ${speed}: only the light of the key`);
+      await m.go(faded);
+      assert.ok(now().every((c) => !Math.max(...c)), `speed ${speed}: dark again`);
+      await v.ask(7, 0x41, 32, 0, speed, 128, 255, 110); // solid reactive
+      await m.go(150);
+      m.tap(key, 20, 40);
+      await m.go(1);
+      const far = (c) => now()[own].reduce((sum, n, i) => sum + Math.abs(n - c[i]), 0);
+      assert.ok(now().every((c, i) => i === own || far(c) > 15), `speed ${speed}: the key has another colour than the rest: ${now()[own]}`);
+      await m.go(faded);
+    }
+  },
+
   async 'the bootloader: Q held while plugging in'(fw) {
     const m = new Mono(fw.uf2);
     m.down(0);

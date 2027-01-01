@@ -20,7 +20,7 @@
         "driver": "custom",
         "center_point": [112, 51],
         "max_brightness": 200,
-        "default": {"val": 110, "speed": 48},
+        "default": {"val": 110, "speed": 32},
         "animations": {
             "breathing": true,
             "band_val": true,
