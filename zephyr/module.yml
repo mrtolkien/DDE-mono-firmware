@@ -1,0 +1,7 @@
+name: dde-mono-firmware
+build:
+  cmake: zmk
+  kconfig: zmk/Kconfig
+  settings:
+    board_root: zmk
+    dts_root: zmk

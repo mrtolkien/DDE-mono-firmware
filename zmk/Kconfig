@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: MIT
+
+config DOKODEMO_LIGHTS
+    bool "Lights with a power switch and a limit for their current"
+    default y
+    depends on DT_HAS_DOKODEMO_LIGHTS_ENABLED
+    depends on LED_STRIP && ZMK_USB
+
+config DOKODEMO_LIGHTS_INIT_PRIORITY
+    int "Init priority of the lights, after the chain's own driver"
+    default 91
+    depends on DOKODEMO_LIGHTS

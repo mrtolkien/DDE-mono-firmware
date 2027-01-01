@@ -1,0 +1,7 @@
+board:
+  name: dokodemo_mono
+  full_name: DokoDemoErgo Mono
+  socs:
+    - name: rp2040
+      variants:
+        - name: zmk

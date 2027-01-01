@@ -1,0 +1,12 @@
+file_format: "1"
+id: dokodemo_mono//zmk
+name: DokoDemoErgo Mono
+type: board
+arch: arm
+features:
+  - keys
+  - studio
+  - underglow
+outputs:
+  - usb
+url: https://github.com/mrtolkien/DDE-mono-firmware

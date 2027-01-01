@@ -1,0 +1,44 @@
+# SPDX-License-Identifier: MIT
+
+description: |
+  A chain of lights behind a power switch. It passes frames on to the chain's
+  own driver, in the order of the keyboard, and dims each frame that would take
+  more current than allowed. The chain has power only while the computer is
+  awake and something is lit.
+
+compatible: "dokodemo,lights"
+
+properties:
+  chain:
+    type: phandle
+    required: true
+    description: The chain itself, for example a WS2812 node.
+
+  power-gpios:
+    type: phandle-array
+    required: true
+    description: Turns on the power of the chain.
+
+  chain-length:
+    type: int
+    required: true
+
+  pixel-order:
+    type: array
+    description: The place in the chain of each light, in the order in which effects run.
+    required: true
+
+  idle-milliamp:
+    type: int
+    required: true
+    description: What all lights take together while they are black.
+
+  full-milliamp:
+    type: int
+    required: true
+    description: What all lights take together at full white.
+
+  max-milliamp:
+    type: int
+    required: true
+    description: The limit for all lights together.

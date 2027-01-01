@@ -1,0 +1,114 @@
+/*
+ * Copyright (c) 2027 Tolki (@mrtolkien)
+ * SPDX-License-Identifier: MIT
+ */
+
+/dts-v1/;
+
+#include <raspberrypi/rpi_pico/rp2040.dtsi>
+#include <arm/raspberrypi/rp2040-boot-mode-retention.dtsi>
+#include <zephyr/dt-bindings/led/led.h>
+#include <zephyr/dt-bindings/pinctrl/rpi-pico-rp2040-pinctrl.h>
+
+/ {
+    model = "DokoDemoErgo Mono";
+    compatible = "dokodemo,mono";
+
+    chosen {
+        zephyr,sram = &sram0;
+        zephyr,flash = &flash0;
+        zephyr,flash-controller = &ssi;
+        zephyr,code-partition = &code_partition;
+        zmk,kscan = &kscan0;
+        zmk,physical-layout = &physical_layout0;
+        zmk,underglow = &lights;
+    };
+
+    lights: lights {
+        compatible = "dokodemo,lights";
+        chain = <&light_chain>;
+        power-gpios = <&gpio0 12 GPIO_ACTIVE_HIGH>;
+        // Calculated from the data sheets, not measured. Everything on the
+        // board shares the 500 mA of a USB port.
+        idle-milliamp = <35>;
+        full-milliamp = <2600>;
+        max-milliamp = <300>;
+        // chain-length and pixel-order come from dokodemo_mono-layout.dtsi
+    };
+};
+
+#include "dokodemo_mono-layout.dtsi"
+
+&pinctrl {
+    light_data_default: light_data_default {
+        group1 {
+            pinmux = <PIO0_P11>;
+        };
+    };
+};
+
+&pio0 {
+    status = "okay";
+
+    light_data {
+        compatible = "worldsemi,ws2812-rpi_pico-pio";
+        pinctrl-0 = <&light_data_default>;
+        pinctrl-names = "default";
+        // 3 + 4 + 5 parts of 104 ns: a 0 is high for 312 ns, a 1 for 728 ns.
+        // That fits both kinds of lights, SK6812MINI-E and SK6812SIDE-A.
+        bit-waveform = <3>, <4>, <5>;
+
+        light_chain: light_chain {
+            gpios = <&gpio0 11 GPIO_ACTIVE_HIGH>;
+            chain-length = <59>;
+            color-mapping = <LED_COLOR_ID_GREEN LED_COLOR_ID_RED LED_COLOR_ID_BLUE>;
+            // The driver counts from when the last lights are still waiting in
+            // its buffer, about 240 us. The lights need 200 us more.
+            reset-delay = <600>;
+            frequency = <800000>;
+        };
+    };
+};
+
+&flash0 {
+    reg = <0x10000000 DT_SIZE_M(2)>;
+
+    partitions {
+        compatible = "fixed-partitions";
+        #address-cells = <1>;
+        #size-cells = <1>;
+
+        second_stage_bootloader: partition@0 {
+            reg = <0x00000000 0x100>;
+            read-only;
+        };
+
+        code_partition: partition@100 {
+            reg = <0x100 (DT_SIZE_K(1536) - 0x100)>;
+            read-only;
+        };
+
+        storage_partition: partition@180000 {
+            reg = <0x180000 DT_SIZE_K(512)>;
+        };
+    };
+};
+
+&timer { status = "okay"; };
+
+&rtc {
+    clocks = <&clocks RPI_PICO_CLKID_CLK_RTC>;
+    status = "okay";
+};
+
+zephyr_udc0: &usbd { status = "okay"; };
+
+&vreg {
+    regulator-always-on;
+    regulator-allowed-modes = <REGULATOR_RPI_PICO_MODE_NORMAL>;
+};
+
+&gpio0 { status = "okay"; };
+
+// Gives the crystal more time to start.
+&xosc { startup-delay-multiplier = <64>; };

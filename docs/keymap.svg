@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 2236" font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+<!-- Made by tools/draw.py from the keymap of QMK: change those, not this file. -->
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(0 0)"><text x="450.0" y="34" font-size="19" font-weight="bold" fill="#222">Base: Colemak-DH</text>
+<g transform="translate(106.5 81.6) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">Q</text></g>
+<g transform="translate(206.3 70.4) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">W</text></g>
+<g transform="translate(283.8 84.1) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">F</text></g>
+<g transform="translate(339.6 128.7) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">P</text></g>
+<g transform="translate(396.1 162.8) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">B</text></g>
+<g transform="translate(503.9 162.8) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">J</text></g>
+<g transform="translate(560.4 128.7) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">L</text></g>
+<g transform="translate(616.2 84.1) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">U</text></g>
+<g transform="translate(693.7 70.4) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">Y</text></g>
+<g transform="translate(793.5 81.6) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">;</text></g>
+<g transform="translate(87.3 140.5) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">A</text></g>
+<g transform="translate(182.8 128.1) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="0.3" font-size="21" fill="#111">R</text><text y="20" font-size="11" fill="#3353b5">Alt</text></g>
+<g transform="translate(257.8 140.5) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="0.3" font-size="21" fill="#111">S</text><text y="20" font-size="11" fill="#3353b5">Ctrl</text></g>
+<g transform="translate(313.6 184.5) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="0.3" font-size="21" fill="#111">T</text><text y="20" font-size="11" fill="#3353b5">Gui</text></g>
+<g transform="translate(370.0 219.2) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">G</text></g>
+<g transform="translate(530.0 219.2) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">M</text></g>
+<g transform="translate(586.4 184.5) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="0.3" font-size="21" fill="#111">N</text><text y="20" font-size="11" fill="#3353b5">Gui</text></g>
+<g transform="translate(642.2 140.5) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="0.3" font-size="21" fill="#111">E</text><text y="20" font-size="11" fill="#3353b5">Ctrl</text></g>
+<g transform="translate(717.2 128.1) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="0.3" font-size="21" fill="#111">I</text><text y="20" font-size="11" fill="#3353b5">Alt</text></g>
+<g transform="translate(812.7 140.5) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">O</text></g>
+<g transform="translate(68.1 199.4) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">Z</text></g>
+<g transform="translate(159.8 185.1) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">X</text></g>
+<g transform="translate(231.8 196.9) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">C</text></g>
+<g transform="translate(287.6 240.9) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">D</text></g>
+<g transform="translate(344.0 275.0) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">V</text></g>
+<g transform="translate(556.0 275.0) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">K</text></g>
+<g transform="translate(612.4 240.9) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">H</text></g>
+<g transform="translate(668.2 196.9) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">,</text></g>
+<g transform="translate(740.2 185.1) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">.</text></g>
+<g transform="translate(831.9 199.4) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">/</text></g>
+<g transform="translate(295.0 340.1) rotate(35)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="-1.8" font-size="15" fill="#111">Shift</text><text y="20" font-size="11" fill="#3353b5">next key</text></g>
+<g transform="translate(347.7 385.4) rotate(45)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="-1.8" font-size="15" fill="#111">Bksp</text><text y="20" font-size="11" fill="#3353b5">NavNum</text></g>
+<g transform="translate(552.3 385.4) rotate(-45)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="-1.8" font-size="15" fill="#111">Space</text><text y="20" font-size="11" fill="#3353b5">NavNum</text></g>
+<g transform="translate(605.0 340.1) rotate(-35)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="-1.8" font-size="15" fill="#111">Tab</text><text y="20" font-size="11" fill="#3353b5">Symbols</text></g>
+<g transform="translate(378.7 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#e8eefc" stroke="#889"/><text y="3.8" font-size="11" fill="#111">Lights</text></g>
+<g transform="translate(426.4 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#e8eefc" stroke="#889"/><text y="3.8" font-size="11" fill="#111">Effect</text></g>
+<g transform="translate(473.6 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#e8eefc" stroke="#889"/><text y="4.5" font-size="13" fill="#111">Play</text></g>
+<g transform="translate(521.3 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#e8eefc" stroke="#889"/><text y="4.5" font-size="13" fill="#111">Mute</text></g>
+</g>
+<g transform="translate(0 447)"><text x="450.0" y="34" font-size="19" font-weight="bold" fill="#222">Symbols: hold right Tab</text>
+<g transform="translate(106.5 81.6) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">^</text></g>
+<g transform="translate(206.3 70.4) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">&lt;</text></g>
+<g transform="translate(283.8 84.1) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">&gt;</text></g>
+<g transform="translate(339.6 128.7) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">$</text></g>
+<g transform="translate(396.1 162.8) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">%</text></g>
+<g transform="translate(503.9 162.8) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">@</text></g>
+<g transform="translate(560.4 128.7) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">&amp;</text></g>
+<g transform="translate(616.2 84.1) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">*</text></g>
+<g transform="translate(693.7 70.4) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">&#x27;</text></g>
+<g transform="translate(793.5 81.6) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">`</text></g>
+<g transform="translate(87.3 140.5) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">{</text></g>
+<g transform="translate(182.8 128.1) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">(</text></g>
+<g transform="translate(257.8 140.5) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">)</text></g>
+<g transform="translate(313.6 184.5) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">}</text></g>
+<g transform="translate(370.0 219.2) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">=</text></g>
+<g transform="translate(530.0 219.2) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">\</text></g>
+<g transform="translate(586.4 184.5) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">+</text></g>
+<g transform="translate(642.2 140.5) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">-</text></g>
+<g transform="translate(717.2 128.1) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">/</text></g>
+<g transform="translate(812.7 140.5) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">&quot;</text></g>
+<g transform="translate(68.1 199.4) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">~</text></g>
+<g transform="translate(159.8 185.1) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">[</text></g>
+<g transform="translate(231.8 196.9) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">]</text></g>
+<g transform="translate(287.6 240.9) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">_</text></g>
+<g transform="translate(344.0 275.0) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">#</text></g>
+<g transform="translate(556.0 275.0) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">|</text></g>
+<g transform="translate(612.4 240.9) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">!</text></g>
+<g transform="translate(668.2 196.9) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">;</text></g>
+<g transform="translate(740.2 185.1) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">:</text></g>
+<g transform="translate(831.9 199.4) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">?</text></g>
+<g transform="translate(295.0 340.1) rotate(35)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(347.7 385.4) rotate(45)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(552.3 385.4) rotate(-45)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(605.0 340.1) rotate(-35)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(378.7 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(426.4 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(473.6 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(521.3 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#f6f6f6" stroke="#889"/></g>
+</g>
+<g transform="translate(0 894)"><text x="450.0" y="34" font-size="19" font-weight="bold" fill="#222">NavNum: hold Backspace or Space</text>
+<g transform="translate(106.5 81.6) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="4.2" font-size="12" fill="#111">Ctrl W</text></g>
+<g transform="translate(206.3 70.4) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">Home</text></g>
+<g transform="translate(283.8 84.1) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">↑</text></g>
+<g transform="translate(339.6 128.7) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">End</text></g>
+<g transform="translate(396.1 162.8) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">PgUp</text></g>
+<g transform="translate(503.9 162.8) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="-1.8" font-size="15" fill="#111">Lock</text><text y="20" font-size="11" fill="#3353b5">this layer</text></g>
+<g transform="translate(560.4 128.7) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">7</text></g>
+<g transform="translate(616.2 84.1) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">8</text></g>
+<g transform="translate(693.7 70.4) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">9</text></g>
+<g transform="translate(793.5 81.6) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">/</text></g>
+<g transform="translate(87.3 140.5) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="4.2" font-size="12" fill="#111">Ctrl A</text></g>
+<g transform="translate(182.8 128.1) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">←</text></g>
+<g transform="translate(257.8 140.5) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">↓</text></g>
+<g transform="translate(313.6 184.5) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">→</text></g>
+<g transform="translate(370.0 219.2) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">PgDn</text></g>
+<g transform="translate(530.0 219.2) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">-</text></g>
+<g transform="translate(586.4 184.5) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">4</text></g>
+<g transform="translate(642.2 140.5) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">5</text></g>
+<g transform="translate(717.2 128.1) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">6</text></g>
+<g transform="translate(812.7 140.5) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">0</text></g>
+<g transform="translate(68.1 199.4) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="4.2" font-size="12" fill="#111">Ctrl Z</text></g>
+<g transform="translate(159.8 185.1) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="4.2" font-size="12" fill="#111">Ctrl X</text></g>
+<g transform="translate(231.8 196.9) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="4.2" font-size="12" fill="#111">Ctrl C</text></g>
+<g transform="translate(287.6 240.9) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="4.2" font-size="12" fill="#111">Ctrl V</text></g>
+<g transform="translate(344.0 275.0) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="4.2" font-size="12" fill="#111">Ctrl Y</text></g>
+<g transform="translate(556.0 275.0) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">,</text></g>
+<g transform="translate(612.4 240.9) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">1</text></g>
+<g transform="translate(668.2 196.9) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">2</text></g>
+<g transform="translate(740.2 185.1) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">3</text></g>
+<g transform="translate(831.9 199.4) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">.</text></g>
+<g transform="translate(295.0 340.1) rotate(35)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(347.7 385.4) rotate(45)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="-1.8" font-size="15" fill="#111">Del</text><text y="20" font-size="11" fill="#3353b5">Fn</text></g>
+<g transform="translate(552.3 385.4) rotate(-45)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="-2.8" font-size="12" fill="#111">Hyper ␣</text><text y="20" font-size="11" fill="#3353b5">Fn</text></g>
+<g transform="translate(605.0 340.1) rotate(-35)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(378.7 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(426.4 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(473.6 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(521.3 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#f6f6f6" stroke="#889"/></g>
+</g>
+<g transform="translate(0 1342)"><text x="450.0" y="34" font-size="19" font-weight="bold" fill="#222">Fn: in NavNum, hold the other reachy thumb too</text>
+<g transform="translate(106.5 81.6) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F1</text></g>
+<g transform="translate(206.3 70.4) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F2</text></g>
+<g transform="translate(283.8 84.1) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F3</text></g>
+<g transform="translate(339.6 128.7) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F4</text></g>
+<g transform="translate(396.1 162.8) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F13</text></g>
+<g transform="translate(503.9 162.8) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="4.2" font-size="12" fill="#111">Light +</text></g>
+<g transform="translate(560.4 128.7) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">Next</text></g>
+<g transform="translate(616.2 84.1) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">Vol +</text></g>
+<g transform="translate(693.7 70.4) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">Scr +</text></g>
+<g transform="translate(793.5 81.6) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">ScrLk</text></g>
+<g transform="translate(87.3 140.5) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F5</text></g>
+<g transform="translate(182.8 128.1) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F6</text></g>
+<g transform="translate(257.8 140.5) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F7</text></g>
+<g transform="translate(313.6 184.5) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F8</text></g>
+<g transform="translate(370.0 219.2) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F14</text></g>
+<g transform="translate(530.0 219.2) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="4.2" font-size="12" fill="#111">Lights</text></g>
+<g transform="translate(586.4 184.5) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="-1.8" font-size="15" fill="#111">Play</text><text y="20" font-size="11" fill="#3353b5">Gui</text></g>
+<g transform="translate(642.2 140.5) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="-1.8" font-size="15" fill="#111">Mute</text><text y="20" font-size="11" fill="#3353b5">Ctrl</text></g>
+<g transform="translate(717.2 128.1) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">Alt</text></g>
+<g transform="translate(812.7 140.5) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="-1.8" font-size="15" fill="#111">PrtSc</text><text y="20" font-size="11" fill="#3353b5">Shift</text></g>
+<g transform="translate(68.1 199.4) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F9</text></g>
+<g transform="translate(159.8 185.1) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F10</text></g>
+<g transform="translate(231.8 196.9) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F11</text></g>
+<g transform="translate(287.6 240.9) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F12</text></g>
+<g transform="translate(344.0 275.0) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">F15</text></g>
+<g transform="translate(556.0 275.0) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="4.2" font-size="12" fill="#111">Light −</text></g>
+<g transform="translate(612.4 240.9) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">Prev</text></g>
+<g transform="translate(668.2 196.9) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">Vol −</text></g>
+<g transform="translate(740.2 185.1) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">Scr −</text></g>
+<g transform="translate(831.9 199.4) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">Ins</text></g>
+<g transform="translate(295.0 340.1) rotate(35)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(347.7 385.4) rotate(45)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">Boot</text></g>
+<g transform="translate(552.3 385.4) rotate(-45)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="4.2" font-size="12" fill="#111">Restart</text></g>
+<g transform="translate(605.0 340.1) rotate(-35)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(378.7 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#e8eefc" stroke="#889"/><text y="4.5" font-size="13" fill="#111">Hue −</text></g>
+<g transform="translate(426.4 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#e8eefc" stroke="#889"/><text y="4.5" font-size="13" fill="#111">Hue +</text></g>
+<g transform="translate(473.6 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#e8eefc" stroke="#889"/><text y="3.8" font-size="11" fill="#111">Slower</text></g>
+<g transform="translate(521.3 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#e8eefc" stroke="#889"/><text y="3.8" font-size="11" fill="#111">Faster</text></g>
+</g>
+<g transform="translate(0 1789)"><text x="450.0" y="34" font-size="19" font-weight="bold" fill="#222">Gaming: . and / together</text>
+<g transform="translate(106.5 81.6) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">Q</text></g>
+<g transform="translate(206.3 70.4) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">W</text></g>
+<g transform="translate(283.8 84.1) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">E</text></g>
+<g transform="translate(339.6 128.7) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">R</text></g>
+<g transform="translate(396.1 162.8) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">T</text></g>
+<g transform="translate(503.9 162.8) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">Y</text></g>
+<g transform="translate(560.4 128.7) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">U</text></g>
+<g transform="translate(616.2 84.1) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">I</text></g>
+<g transform="translate(693.7 70.4) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">O</text></g>
+<g transform="translate(793.5 81.6) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">P</text></g>
+<g transform="translate(87.3 140.5) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">A</text></g>
+<g transform="translate(182.8 128.1) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">S</text></g>
+<g transform="translate(257.8 140.5) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">D</text></g>
+<g transform="translate(313.6 184.5) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">F</text></g>
+<g transform="translate(370.0 219.2) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">G</text></g>
+<g transform="translate(530.0 219.2) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">H</text></g>
+<g transform="translate(586.4 184.5) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="0.3" font-size="21" fill="#111">J</text><text y="20" font-size="11" fill="#3353b5">Gui</text></g>
+<g transform="translate(642.2 140.5) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="0.3" font-size="21" fill="#111">K</text><text y="20" font-size="11" fill="#3353b5">Ctrl</text></g>
+<g transform="translate(717.2 128.1) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="0.3" font-size="21" fill="#111">L</text><text y="20" font-size="11" fill="#3353b5">Alt</text></g>
+<g transform="translate(812.7 140.5) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">;</text></g>
+<g transform="translate(68.1 199.4) rotate(18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">Z</text></g>
+<g transform="translate(159.8 185.1) rotate(22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">X</text></g>
+<g transform="translate(231.8 196.9) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">C</text></g>
+<g transform="translate(287.6 240.9) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">V</text></g>
+<g transform="translate(344.0 275.0) rotate(25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">B</text></g>
+<g transform="translate(556.0 275.0) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">N</text></g>
+<g transform="translate(612.4 240.9) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">M</text></g>
+<g transform="translate(668.2 196.9) rotate(-25)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">,</text></g>
+<g transform="translate(740.2 185.1) rotate(-22)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">.</text></g>
+<g transform="translate(831.9 199.4) rotate(-18)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="7.3" font-size="21" fill="#111">/</text></g>
+<g transform="translate(295.0 340.1) rotate(35)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">Shift</text></g>
+<g transform="translate(347.7 385.4) rotate(45)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#fff" stroke="#889"/><text y="5.2" font-size="15" fill="#111">Space</text></g>
+<g transform="translate(552.3 385.4) rotate(-45)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="-1.8" font-size="15" fill="#111">Bksp</text><text y="20" font-size="11" fill="#3353b5">NavNum</text></g>
+<g transform="translate(605.0 340.1) rotate(-35)"><rect x="-28.5" y="-28.5" width="57.0" height="57.0" rx="7.0" fill="#e8eefc" stroke="#889"/><text y="-1.8" font-size="15" fill="#111">Tab</text><text y="20" font-size="11" fill="#3353b5">Symbols</text></g>
+<g transform="translate(378.7 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(426.4 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(473.6 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#f6f6f6" stroke="#889"/></g>
+<g transform="translate(521.3 63.6) rotate(0)"><rect x="-19.2" y="-19.2" width="38.4" height="38.4" rx="19.2" fill="#f6f6f6" stroke="#889"/></g>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+# The ZMK version this keyboard is built with. Change `revision` to update.
+manifest:
+  remotes:
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
+  projects:
+    - name: zmk
+      remote: zmkfirmware
+      revision: 6e2ef41e022d555b10f116e395832913f71717b3
+      import:
+        file: app/west.yml
+        # Only what an RP2040 needs: the whole list is several gigabytes.
+        name-allowlist:
+          - zephyr
+          - cmsis
+          - cmsis_6
+          - hal_rpi_pico
+          - lvgl # only its settings, no display is built
+          - nanopb
+          - zmk-studio-messages
+  self:
+    path: config

@@ -1,0 +1,10 @@
+{
+  "name": "dde-mono-firmware-tests",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "protobufjs": "7.5.4",
+    "rp2040js": "1.4.4"
+  }
+}

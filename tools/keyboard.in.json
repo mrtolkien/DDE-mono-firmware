@@ -1,0 +1,47 @@
+{
+    "manufacturer": "DokoDemo",
+    "keyboard_name": "DokoDemoErgo Mono",
+    "maintainer": "mrtolkien",
+    "url": "https://github.com/mrtolkien/DDE-mono-firmware",
+    "usb": {"vid": "0xFEED", "pid": "0x4D4E", "device_version": "0.1.0"},
+    "processor": "RP2040",
+    "bootloader": "rp2040",
+    "diode_direction": "COL2ROW",
+    "matrix_pins": {},
+    "features": {
+        "bootmagic": true,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true,
+        "rgb_matrix": true
+    },
+    "ws2812": {},
+    "rgb_matrix": {
+        "driver": "custom",
+        "center_point": [112, 51],
+        "max_brightness": 200,
+        "default": {"val": 110, "speed": 48},
+        "animations": {
+            "breathing": true,
+            "band_val": true,
+            "cycle_all": true,
+            "cycle_left_right": true,
+            "cycle_up_down": true,
+            "cycle_out_in": true,
+            "cycle_pinwheel": true,
+            "gradient_left_right": true,
+            "gradient_up_down": true,
+            "hue_wave": true,
+            "raindrops": true,
+            "rainbow_moving_chevron": true,
+            "solid_reactive_simple": true,
+            "solid_reactive": true,
+            "solid_reactive_wide": true,
+            "solid_splash": true,
+            "splash": true,
+            "typing_heatmap": true
+        },
+        "layout": []
+    },
+    "layouts": {}
+}

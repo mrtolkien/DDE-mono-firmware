@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: MIT
+
+if BOARD_DOKODEMO_MONO
+
+# At most 16 characters.
+config ZMK_KEYBOARD_NAME
+    default "DokoDemoErgoMono"
+
+config RP2_FLASH_W25Q080
+    default y
+
+endif # BOARD_DOKODEMO_MONO
